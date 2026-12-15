@@ -14,12 +14,21 @@ Open Raidborn once and it stays next to the Windows clock. When a raid starts, i
 
 While you play it only records, using your graphics card. Everything else happens afterwards.
 
+Every clip is ready to send: under 20 MB and copied so you can paste it into Discord, or vertical for TikTok and Shorts. And your best firefights of the week come together in a single video.
+
 ## With the guide at your side
 
 | Quests with their map | Builds for each weapon |
 | --- | --- |
 | ![A quest with its map](img/mision.webp) | ![M4A1 builds](img/armas.webp) |
 | What to do, where, and what to bring. It ticks off the quests you take and hand in, separately for your seasonal, main and PvE characters. | Several per weapon, with recoil, ergonomics, price and what each one is for. The ones tested on video link to the video. |
+| **What every item is worth right now** | **What you still need for Kappa** |
+| ![The LEDX price on the flea market](img/items-en.webp) | ![The Kappa items](img/kappa-en.webp) |
+| The in-game flea market price, whether to keep it or sell it, and to whom. | Tick off the ones you have stashed and see where each one spawns. What the hideout needs is there too. |
+
+![Your quests on Shoreline, with its extracts](img/maps-en.webp)
+
+<p align="center"><sub>Before you go in: your quests on that map, what to bring, the extracts and the bosses.</sub></p>
 
 ## Is it safe for my account?
 
@@ -48,7 +57,7 @@ New versions show up inside the app and install with one button, never during a 
 
 ## Credits
 
-- Quests, weapons and prices: [tarkov.dev](https://tarkov.dev)
+- Quests, items, weapons and prices: [tarkov.dev](https://tarkov.dev)
 - Maps: Shebuka and the [tarkov.dev](https://github.com/the-hideout/tarkov-dev-svg-maps) community, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - Builds: the Tarkov Gun Builds channel, with a link to each video
 - Cover photos, public domain: Cpl. Kevin Jones (U.S. Marine Corps), Sgt. Charles Probst (U.S. Army) and "Iraq-dusk", on Wikimedia Commons. Their appearance does not imply endorsement by the U.S. Department of Defense.
