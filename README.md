@@ -16,13 +16,13 @@ Mientras juegas solo graba, con la tarjeta de video. Todo lo demás lo hace desp
 
 El clip queda bajo 20 MB y copiado: lo pegas en el chat con **Ctrl + V**. Y tus mejores tiroteos de la semana se juntan en un solo video.
 
-<p align="center"><img src="img/lamina-objetos.webp" alt="Cuánto vale ahora cada objeto, y si conviene guardarlo. El LEDX, a 578.000 rublos en el mercado" width="100%"></p>
+<p align="center"><img src="img/lamina-objetos.webp" alt="Un mercado como el del juego: la lista de lo que te falta y la ficha del LEDX, a 578.000 rublos" width="100%"></p>
 
-El precio del mercado del juego, quién te paga más y qué misiones lo piden.
+El precio de ahora, si conviene guardarlo, quién te paga más y en qué mapas buscarlo.
 
-<p align="center"><img src="img/lamina-mapas.webp" alt="Qué hacer en cada mapa, antes de entrar: tus misiones en Shoreline, numeradas en el mapa, con las salidas" width="100%"></p>
+<p align="center"><img src="img/lamina-mapas.webp" alt="Explora el mapa antes de entrar: Shoreline con tus misiones, las salidas, las puertas con llave y el botín caro" width="100%"></p>
 
-Marca solas las misiones que tomas y entregas, por separado para tu personaje de temporada, el principal y el de PvE. También las salidas, los jefes y las llaves.
+Acércate, prende lo que quieras ver (salidas, jefes, llaves, cajas, botín) y busca cualquier cosa. Las misiones que tomas y entregas se marcan solas, por separado para tu personaje de temporada, el principal y el de PvE.
 
 <p align="center"><img src="img/lamina-armas.webp" alt="Varias builds por arma, y para qué sirve cada una: seis builds de la M4A1 con su retroceso, ergonomía y precio" width="100%"></p>
 
@@ -40,7 +40,8 @@ Las probadas en video enlazan al video.
 Raidborn mira el juego solo desde afuera:
 
 - lee los archivos de registro que Tarkov escribe en tu disco;
-- graba su ventana y su sonido con las funciones de Windows, como cualquier grabador.
+- graba su ventana y su sonido con las funciones de Windows, como cualquier grabador;
+- en el menú, mira esa misma ventana para saber tu nivel y la hora del juego. No guarda esas imágenes.
 
 No abre el proceso del juego, no lee su memoria, no inyecta nada, no dibuja encima y no le manda teclas. Battlestate no ha aprobado ni revisado esta app, así que nadie te puede prometer más que eso.
 

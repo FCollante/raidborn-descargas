@@ -16,13 +16,13 @@ While you play it only records, using your graphics card. Everything else happen
 
 The clip stays under 20 MB and gets copied: paste it in the chat with **Ctrl + V**. And your best firefights of the week come together in a single video.
 
-<p align="center"><img src="img/lamina-objetos-en.webp" alt="What every item is worth now, and whether to keep it. The LEDX, at 578,000 roubles on the flea market" width="100%"></p>
+<p align="center"><img src="img/lamina-objetos-en.webp" alt="A market like the game’s: the list of what you still need and the LEDX sheet, at 578,000 roubles" width="100%"></p>
 
-The in-game flea market price, who pays you the most and which quests want it.
+The current price, whether to keep it, who pays you the most and which maps to look on.
 
-<p align="center"><img src="img/lamina-mapas-en.webp" alt="What to do on every map, before you go in: your quests on Shoreline, numbered on the map, with the extracts" width="100%"></p>
+<p align="center"><img src="img/lamina-mapas-en.webp" alt="Explore the map before you go in: Shoreline with your quests, extracts, locked doors and valuable loot" width="100%"></p>
 
-It ticks off the quests you take and hand in, separately for your seasonal, main and PvE characters. Extracts, bosses and keys are there too.
+Zoom in, switch on what you want to see (extracts, bosses, keys, crates, loot) and search for anything. The quests you take and hand in are ticked off for you, separately for your seasonal, main and PvE characters.
 
 <p align="center"><img src="img/lamina-armas-en.webp" alt="Several builds per weapon, and what each is for: six M4A1 builds with recoil, ergonomics and price" width="100%"></p>
 
@@ -40,7 +40,8 @@ The ones tested on video link to the video.
 Raidborn only looks at the game from the outside:
 
 - it reads the log files Tarkov writes to your disk;
-- it records the game's window and sound through Windows, like any other recorder.
+- it records the game's window and sound through Windows, like any other recorder;
+- in the menu, it looks at that same window to learn your level and the in-game time. It does not save those images.
 
 It does not open the game's process, read its memory, inject anything, draw over it or send it any keys. Battlestate has not approved or reviewed this app, so nobody can promise you more than that.
 
