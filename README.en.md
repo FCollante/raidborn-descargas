@@ -6,29 +6,34 @@
 
 <p align="center">Windows 10 and 11 · Free · In English and Spanish · <a href="README.md">Léelo en español</a></p>
 
-![Raidborn's Home, with Tarkov time in the sky](img/inicio.webp)
+<p align="center"><img src="img/lamina-clips-en.webp" alt="Play. The clips show up on their own: one per firefight, one per F8 mark and one of the ending" width="100%"></p>
 
-## Play. The clips show up on their own.
-
-Open Raidborn once and it stays next to the Windows clock. When a raid starts, it records. When you are back in the menu, it leaves you the full raid and its clips: one per firefight, one for each moment you mark with **F8**, and one of the ending.
+Open Raidborn once and it stays next to the Windows clock. When a raid starts, it records. When you are back in the menu, it leaves you the full raid and its clips.
 
 While you play it only records, using your graphics card. Everything else happens afterwards.
 
-Every clip is ready to send: under 20 MB and copied so you can paste it into Discord, or vertical for TikTok and Shorts. And your best firefights of the week come together in a single video.
+<p align="center"><img src="img/lamina-mandar-en.webp" alt="One button and it’s on Discord. Or vertical, for TikTok and Shorts" width="100%"></p>
 
-## With the guide at your side
+The clip stays under 20 MB and gets copied: paste it in the chat with **Ctrl + V**. And your best firefights of the week come together in a single video.
 
-| Quests with their map | Builds for each weapon |
-| --- | --- |
-| ![A quest with its map](img/mision.webp) | ![M4A1 builds](img/armas.webp) |
-| What to do, where, and what to bring. It ticks off the quests you take and hand in, separately for your seasonal, main and PvE characters. | Several per weapon, with recoil, ergonomics, price and what each one is for. The ones tested on video link to the video. |
-| **What every item is worth right now** | **What you still need for Kappa** |
-| ![The LEDX price on the flea market](img/items-en.webp) | ![The Kappa items](img/kappa-en.webp) |
-| The in-game flea market price, whether to keep it or sell it, and to whom. | Tick off the ones you have stashed and see where each one spawns. What the hideout needs is there too. |
+<p align="center"><img src="img/lamina-objetos-en.webp" alt="What every item is worth now, and whether to keep it. The LEDX, at 578,000 roubles on the flea market" width="100%"></p>
 
-![Your quests on Shoreline, with its extracts](img/maps-en.webp)
+The in-game flea market price, who pays you the most and which quests want it.
 
-<p align="center"><sub>Before you go in: your quests on that map, what to bring, the extracts and the bosses.</sub></p>
+<p align="center"><img src="img/lamina-mapas-en.webp" alt="What to do on every map, before you go in: your quests on Shoreline, numbered on the map, with the extracts" width="100%"></p>
+
+It ticks off the quests you take and hand in, separately for your seasonal, main and PvE characters. Extracts, bosses and keys are there too.
+
+<p align="center"><img src="img/lamina-armas-en.webp" alt="Several builds per weapon, and what each is for: six M4A1 builds with recoil, ergonomics and price" width="100%"></p>
+
+The ones tested on video link to the video.
+
+<p align="center"><img src="img/lamina-kappa-en.webp" alt="What you still need for Kappa: tick off the items you have stashed" width="49%">
+<img src="img/lamina-numeros-en.webp" alt="Your numbers and your week: raids, time in raid, firefights and shots" width="49%"></p>
+
+<p align="center"><img src="img/vision-en.webp" alt="The app’s cover with night vision on" width="100%"></p>
+
+<p align="center"><sub>The N key turns night vision on. It does nothing useful, but it looks amazing.</sub></p>
 
 ## Is it safe for my account?
 

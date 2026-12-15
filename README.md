@@ -6,31 +6,32 @@
 
 <p align="center">Windows 10 y 11 · Gratis · En español y en inglés · <a href="README.en.md">Read this in English</a></p>
 
-![Inicio de Raidborn, con la hora de Tarkov en el cielo](img/inicio.webp)
+<p align="center"><img src="img/lamina-clips.webp" alt="Juega. Los clips aparecen solos: uno por cada tiroteo, uno por cada marca con F8 y uno del final" width="100%"></p>
 
-## Juega. Los clips aparecen solos.
-
-Abres Raidborn una vez y queda al lado del reloj de Windows. Cuando empieza la raid, graba. Cuando vuelves al menú, deja la raid completa y sus clips: uno por cada tiroteo, uno por cada momento que marques con **F8** y uno del final.
+Abres Raidborn una vez y queda al lado del reloj de Windows. Cuando empieza la raid, graba. Cuando vuelves al menú, deja la raid completa y sus clips.
 
 Mientras juegas solo graba, con la tarjeta de video. Todo lo demás lo hace después.
 
-Cada clip sale listo para mandar: bajo 20 MB y copiado para pegarlo en Discord, o vertical para TikTok y Shorts. Y tus mejores tiroteos de la semana se juntan en un solo video.
+<p align="center"><img src="img/lamina-mandar.webp" alt="Un botón y está en Discord. O vertical, para TikTok y Shorts" width="100%"></p>
 
-## Y trae la guía al lado
+El clip queda bajo 20 MB y copiado: lo pegas en el chat con **Ctrl + V**. Y tus mejores tiroteos de la semana se juntan en un solo video.
 
-| Misiones con su mapa | Builds por arma |
-| --- | --- |
-| ![Una misión con su mapa](img/mision.webp) | ![Las builds de la M4A1](img/armas.webp) |
-| Qué hay que hacer, dónde, y qué llevar. Marca sola las misiones que tomas y entregas, por separado para tu personaje de temporada, el principal y el de PvE. | Varias por arma, con su retroceso, su ergonomía, su precio y para qué sirve cada una. Las probadas en video enlazan al video. |
-| **Cuánto vale cada objeto ahora** | **Lo que te falta para el Kappa** |
-| ![El precio del LEDX en el mercado](img/objetos.webp) | ![Los objetos del Kappa](img/kappa.webp) |
-| El precio del mercado del juego, si conviene guardarlo o venderlo, y a quién. | Marca los que ya guardaste y mira dónde sale cada uno. También lo que pide el refugio. |
+<p align="center"><img src="img/lamina-objetos.webp" alt="Cuánto vale ahora cada objeto, y si conviene guardarlo. El LEDX, a 578.000 rublos en el mercado" width="100%"></p>
 
-![Tus misiones en Shoreline, con sus salidas](img/mapas.webp)
+El precio del mercado del juego, quién te paga más y qué misiones lo piden.
 
-<p align="center"><sub>Antes de entrar: tus misiones en ese mapa, qué llevar, las salidas y los jefes.</sub></p>
+<p align="center"><img src="img/lamina-mapas.webp" alt="Qué hacer en cada mapa, antes de entrar: tus misiones en Shoreline, numeradas en el mapa, con las salidas" width="100%"></p>
 
-![La portada con visión nocturna](img/vision.webp)
+Marca solas las misiones que tomas y entregas, por separado para tu personaje de temporada, el principal y el de PvE. También las salidas, los jefes y las llaves.
+
+<p align="center"><img src="img/lamina-armas.webp" alt="Varias builds por arma, y para qué sirve cada una: seis builds de la M4A1 con su retroceso, ergonomía y precio" width="100%"></p>
+
+Las probadas en video enlazan al video.
+
+<p align="center"><img src="img/lamina-kappa.webp" alt="Lo que te falta para el Kappa: marca los objetos que ya guardaste" width="49%">
+<img src="img/lamina-numeros.webp" alt="Tus números y tu semana: raids, tiempo en raid, tiroteos y disparos" width="49%"></p>
+
+<p align="center"><img src="img/vision.webp" alt="La portada de la app con la visión nocturna prendida" width="100%"></p>
 
 <p align="center"><sub>La tecla N prende la visión nocturna. No sirve para nada, pero se ve increíble.</sub></p>
 
