@@ -53,7 +53,7 @@ New versions show up inside the app and install with one button, never during a 
 - Builds: the Tarkov Gun Builds channel, with a link to each video
 - Cover photos, public domain: Cpl. Kevin Jones (U.S. Marine Corps), Sgt. Charles Probst (U.S. Army) and "Iraq-dusk", on Wikimedia Commons. Their appearance does not imply endorsement by the U.S. Department of Defense.
 - Goggle sound: CC0 recordings by Joao_Janz, Puerta118m, rylandbrooks, alisonmartinez and Nightflame, on Freesound
-- Typeface: [Barlow](https://github.com/jpt/barlow), SIL Open Font License
+- Typeface: [Manrope](https://github.com/sharanda/manrope), SIL Open Font License
 - Video: includes [FFmpeg](https://ffmpeg.org) 9.0.2, built by [gyan.dev](https://www.gyan.dev/ffmpeg/builds/), under the [GPL v3](https://www.gnu.org/licenses/gpl-3.0.html). It is a separate, unmodified program; its [source code](https://ffmpeg.org/download.html) is public.
 
 Escape from Tarkov is a trademark of Battlestate Games. Raidborn is a personal project and is not affiliated with them.

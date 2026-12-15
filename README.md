@@ -57,7 +57,7 @@ Las versiones nuevas avisan dentro de la app y se instalan con un botón, nunca 
 - Builds: el canal Tarkov Gun Builds, con enlace a cada video
 - Fotos de la portada, de dominio público: Cpl. Kevin Jones (Cuerpo de Marines de EE. UU.), Sgt. Charles Probst (Ejército de EE. UU.) e "Iraq-dusk", en Wikimedia Commons. Que aparezcan aquí no significa que el Departamento de Defensa respalde esta app.
 - Sonido del visor: grabaciones CC0 de Joao_Janz, Puerta118m, rylandbrooks, alisonmartinez y Nightflame, en Freesound
-- Letra: [Barlow](https://github.com/jpt/barlow), SIL Open Font License
+- Letra: [Manrope](https://github.com/sharanda/manrope), SIL Open Font License
 - Video: incluye [FFmpeg](https://ffmpeg.org) 9.0.2, compilado por [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) y bajo la [GPL v3](https://www.gnu.org/licenses/gpl-3.0.html). Es un programa aparte, sin modificar; su [código fuente](https://ffmpeg.org/download.html) es público.
 
 Escape from Tarkov es una marca de Battlestate Games. Raidborn es un proyecto personal y no tiene relación con ellos.
