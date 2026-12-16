@@ -6,11 +6,13 @@
 
 <p align="center">Windows 10 y 11 · Gratis · En español y en inglés · <a href="README.en.md">Read this in English</a></p>
 
-<p align="center"><img src="img/lamina-clips.webp" alt="Juega. Los clips aparecen solos: uno por cada tiroteo, uno por cada marca con F8 y uno del final" width="100%"></p>
+<p align="center"><img src="img/lamina-clips.webp" alt="Juega. Los clips aparecen solos: de los jugadores y jefes que matas, de cada marca con F8 y del final" width="100%"></p>
 
 Abres Raidborn una vez y queda al lado del reloj de Windows. Cuando empieza la raid, graba. Cuando vuelves al menú, deja la raid completa y sus clips.
 
 Mientras juegas solo graba, con la tarjeta de video. Todo lo demás lo hace después.
+
+El juego, Discord y tu micrófono quedan por separado: puedes silenciar uno al ver el clip y también al mandarlo. Si cortas la grabación sin querer, la retomas con un botón.
 
 <p align="center"><img src="img/lamina-mandar.webp" alt="Un botón y está en Discord. O vertical, para TikTok y Shorts" width="100%"></p>
 
@@ -22,7 +24,7 @@ El precio de ahora, si conviene guardarlo, quién te paga más y en qué mapas b
 
 <p align="center"><img src="img/lamina-mapas.webp" alt="Explora el mapa antes de entrar: Shoreline con tus misiones, las salidas, las puertas con llave y el botín caro" width="100%"></p>
 
-Acércate, prende lo que quieras ver (salidas, jefes, llaves, cajas, botín) y busca cualquier cosa. Las misiones que tomas y entregas se marcan solas, por separado para tu personaje de temporada, el principal y el de PvE.
+Acércate, prende lo que quieras ver (salidas, jefes, llaves, cajas, botín) y busca cualquier cosa. Y en la raid muestra dónde estás cada vez que abres el inventario: se prepara una vez en los controles de Tarkov. Las misiones que tomas y entregas se marcan solas, por separado para tu personaje de temporada, el principal y el de PvE.
 
 <p align="center"><img src="img/lamina-armas.webp" alt="Varias builds por arma, y para qué sirve cada una: seis builds de la M4A1 con su retroceso, ergonomía y precio" width="100%"></p>
 
@@ -41,7 +43,9 @@ Raidborn mira el juego solo desde afuera:
 
 - lee los archivos de registro que Tarkov escribe en tu disco;
 - graba su ventana y su sonido con las funciones de Windows, como cualquier grabador;
-- en el menú, mira esa misma ventana para saber tu nivel y la hora del juego. No guarda esas imágenes.
+- en el menú, mira esa misma ventana para saber tu nivel, la hora del juego y qué misiones te muestra cada comerciante. No guarda esas imágenes;
+- al terminar, lee a quién mataste en las pantallas del final que quedaron grabadas;
+- tu posición la saca del nombre de las capturas que sacas tú con la tecla del juego.
 
 No abre el proceso del juego, no lee su memoria, no inyecta nada, no dibuja encima y no le manda teclas. Battlestate no ha aprobado ni revisado esta app, así que nadie te puede prometer más que eso.
 
@@ -57,8 +61,8 @@ Las versiones nuevas avisan dentro de la app y se instalan con un botón, nunca 
 
 ## Lo que todavía no hace perfecto
 
-- Encuentra los tiroteos por el sonido, así que puede cortar clips de más o de menos. En Ajustes eliges cuántos disparos hacen falta.
-- Sabe que hubo disparos, no si mataste a alguien.
+- Encuentra los tiroteos por el sonido y las bajas en la lista del final. Si no entiende esa lista, guarda un clip de cada tiroteo. Leer las bajas también es nuevo.
+- Tu posición en el mapa no te sigue sola: se pone al día con cada captura del juego. Es nuevo y está en prueba.
 - Es una versión temprana: todavía falta probarla en más raids y en más PC. Si algo falla, [cuéntalo acá](https://github.com/FCollante/raidborn-descargas/issues).
 
 ## Créditos

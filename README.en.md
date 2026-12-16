@@ -6,11 +6,13 @@
 
 <p align="center">Windows 10 and 11 · Free · In English and Spanish · <a href="README.md">Léelo en español</a></p>
 
-<p align="center"><img src="img/lamina-clips-en.webp" alt="Play. The clips show up on their own: one per firefight, one per F8 mark and one of the ending" width="100%"></p>
+<p align="center"><img src="img/lamina-clips-en.webp" alt="Play. The clips show up on their own: of the players and bosses you kill, of every F8 mark and of the ending" width="100%"></p>
 
 Open Raidborn once and it stays next to the Windows clock. When a raid starts, it records. When you are back in the menu, it leaves you the full raid and its clips.
 
 While you play it only records, using your graphics card. Everything else happens afterwards.
+
+The game, Discord and your mic are kept apart: you can mute any of them when you watch a clip and when you send it. If you stop recording by accident, one button picks it up again.
 
 <p align="center"><img src="img/lamina-mandar-en.webp" alt="One button and it’s on Discord. Or vertical, for TikTok and Shorts" width="100%"></p>
 
@@ -22,7 +24,7 @@ The current price, whether to keep it, who pays you the most and which maps to l
 
 <p align="center"><img src="img/lamina-mapas-en.webp" alt="Explore the map before you go in: Shoreline with your quests, extracts, locked doors and valuable loot" width="100%"></p>
 
-Zoom in, switch on what you want to see (extracts, bosses, keys, crates, loot) and search for anything. The quests you take and hand in are ticked off for you, separately for your seasonal, main and PvE characters.
+Zoom in, switch on what you want to see (extracts, bosses, keys, crates, loot) and search for anything. And in a raid it shows where you are whenever you open your inventory: you set it up once in Tarkov's controls. The quests you take and hand in are ticked off for you, separately for your seasonal, main and PvE characters.
 
 <p align="center"><img src="img/lamina-armas-en.webp" alt="Several builds per weapon, and what each is for: six M4A1 builds with recoil, ergonomics and price" width="100%"></p>
 
@@ -41,7 +43,9 @@ Raidborn only looks at the game from the outside:
 
 - it reads the log files Tarkov writes to your disk;
 - it records the game's window and sound through Windows, like any other recorder;
-- in the menu, it looks at that same window to learn your level and the in-game time. It does not save those images.
+- in the menu, it looks at that same window to learn your level, the in-game time and which quests each trader shows you. It does not save those images;
+- afterwards, it reads who you killed from the end screens that were recorded;
+- it gets your position from the names of the screenshots you take with the game's own key.
 
 It does not open the game's process, read its memory, inject anything, draw over it or send it any keys. Battlestate has not approved or reviewed this app, so nobody can promise you more than that.
 
@@ -57,8 +61,8 @@ New versions show up inside the app and install with one button, never during a 
 
 ## What is not perfect yet
 
-- It finds firefights by sound, so it may cut too many or too few clips. You can set how many shots it takes in Settings.
-- It knows there were shots, not whether you got the kill.
+- It finds firefights by sound and kills from the list at the end. If it can't make sense of that list, it keeps a clip of every firefight. Reading kills is new too.
+- Your position on the map doesn't follow you by itself: it updates with every in-game screenshot. This is new and still being tested.
 - This is an early version and still needs testing in more raids and on more PCs. If something breaks, [tell us here](https://github.com/FCollante/raidborn-descargas/issues).
 
 ## Credits
