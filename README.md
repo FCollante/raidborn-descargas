@@ -43,11 +43,16 @@ Raidborn mira el juego solo desde afuera:
 
 - lee los archivos de registro que Tarkov escribe en tu disco;
 - graba su ventana y su sonido con las funciones de Windows, como cualquier grabador;
-- en el menú, mira esa misma ventana para saber tu nivel, la hora del juego y qué misiones te muestra cada comerciante. No guarda esas imágenes;
+- en el menú, mira esa misma ventana para saber tu nivel, la hora del juego, qué misiones te muestra cada comerciante y cómo va tu refugio. No guarda esas imágenes;
+- lee dos ajustes de Tarkov, sin cambiarlos: con qué tecla abres el inventario y en qué modo de pantalla juegas;
 - al terminar, lee a quién mataste en las pantallas del final que quedaron grabadas;
 - tu posición la saca del nombre de las capturas que sacas tú con la tecla del juego.
 
-No abre el proceso del juego, no lee su memoria, no inyecta nada, no dibuja encima y no le manda teclas. Battlestate no ha aprobado ni revisado esta app, así que nadie te puede prometer más que eso.
+No abre el proceso del juego, no lee su memoria, no inyecta nada y no le manda teclas.
+
+Encima del juego solo puede mostrar dos ventanas suyas, y vienen apagadas: el panel que sale al abrir el inventario, y un letrero de dos segundos al marcar un clip, que se prende junto con el panel.
+
+Battlestate no ha aprobado ni revisado esta app, así que nadie te puede prometer más que eso.
 
 Tampoco sube nada tuyo. Las raids quedan en tu carpeta `Videos/Raidborn`. Solo se conecta para bajar los datos de la guía (tarkov.dev y Steam) y para ver en GitHub si hay una versión nueva.
 
@@ -57,7 +62,7 @@ Tampoco sube nada tuyo. Las raids quedan en tu carpeta `Videos/Raidborn`. Solo s
 2. Windows puede decir "Windows protegió su PC", porque el instalador no tiene un certificado pagado. Elige **Más información** y **Ejecutar de todas formas**.
 3. En Tarkov, usa el modo de pantalla **Sin bordes**.
 
-Las versiones nuevas avisan dentro de la app y se instalan con un botón, nunca durante una raid.
+Las versiones nuevas se instalan solas cuando no molestan, nunca durante una raid. Si prefieres hacerlo con un botón, se cambia en Ajustes.
 
 ## Lo que todavía no hace perfecto
 

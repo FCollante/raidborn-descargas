@@ -43,11 +43,16 @@ Raidborn only looks at the game from the outside:
 
 - it reads the log files Tarkov writes to your disk;
 - it records the game's window and sound through Windows, like any other recorder;
-- in the menu, it looks at that same window to learn your level, the in-game time and which quests each trader shows you. It does not save those images;
+- in the menu, it looks at that same window to learn your level, the in-game time, which quests each trader shows you and how your hideout is going. It does not save those images;
+- it reads two Tarkov settings, without changing them: the key that opens your inventory and your screen mode;
 - afterwards, it reads who you killed from the end screens that were recorded;
 - it gets your position from the names of the screenshots you take with the game's own key.
 
-It does not open the game's process, read its memory, inject anything, draw over it or send it any keys. Battlestate has not approved or reviewed this app, so nobody can promise you more than that.
+It does not open the game's process, read its memory, inject anything or send it any keys.
+
+Over the game it can only show two windows of its own, and they come turned off: the panel that appears when you open your inventory, and a two-second sign when you mark a clip, which turns on along with the panel.
+
+Battlestate has not approved or reviewed this app, so nobody can promise you more than that.
 
 It does not upload anything of yours either. Raids stay in your `Videos/Raidborn` folder. It only goes online to download the guide's data (tarkov.dev and Steam) and to check GitHub for new versions.
 
@@ -57,7 +62,7 @@ It does not upload anything of yours either. Raids stay in your `Videos/Raidborn
 2. Windows may say "Windows protected your PC", because the installer has no paid certificate. Choose **More info** and then **Run anyway**.
 3. In Tarkov, use the **Borderless** screen mode.
 
-New versions show up inside the app and install with one button, never during a raid.
+New versions install themselves when they won't get in your way, never during a raid. If you would rather press a button, you can change that in Settings.
 
 ## What is not perfect yet
 
