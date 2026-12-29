@@ -26,6 +26,8 @@ The current price, whether to keep it, who pays you the most and which maps to l
 
 Zoom in, switch on what you want to see (extracts, bosses, keys, crates, loot) and search for anything. And in a raid it shows where you are whenever you open your inventory: you set it up once in Tarkov's controls. The quests you take and hand in are ticked off for you, separately for your seasonal, main and PvE characters.
 
+If you play with friends, you share the map: the Group button at the top creates a group; send them the code and everyone sees where the others are, the plan you draw and the enemies you mark.
+
 <p align="center"><img src="img/lamina-armas-en.webp" alt="Several builds per weapon, and what each is for: six M4A1 builds with recoil, ergonomics and price" width="100%"></p>
 
 The ones tested on video link to the video.
@@ -54,7 +56,9 @@ Over the game it can only show two windows of its own, and they come turned off:
 
 Battlestate has not approved or reviewed this app, so nobody can promise you more than that.
 
-It does not upload anything of yours either. Raids stay in your `Videos/Raidborn` folder. It only goes online to download the guide's data (tarkov.dev and Steam) and to check GitHub for new versions.
+Your raids and clips are not uploaded: they stay in your `Videos/Raidborn` folder. The app goes online to download the guide's data and maps (tarkov.dev and Steam) and to check GitHub for new versions.
+
+If you join a group, it also sends your name while the window is open (so your friends can see you're around), your position only during a raid, and what you draw. It is encrypted with the group's code, so only the people who have it can read it, and it is deleted from the server after 3 hours. Without a group it sends nothing.
 
 ## Install
 
@@ -62,18 +66,19 @@ It does not upload anything of yours either. Raids stay in your `Videos/Raidborn
 2. Windows may say "Windows protected your PC", because the installer has no paid certificate. Choose **More info** and then **Run anyway**.
 3. In Tarkov, use the **Borderless** screen mode.
 
-New versions install themselves when they won't get in your way, never during a raid. If you would rather press a button, you can change that in Settings.
+New versions install themselves when they won't get in your way, never during a raid, and if the app is open it tells you on Home. If you would rather press a button, you can change that in Settings.
 
 ## What is not perfect yet
 
 - It finds firefights by sound and kills from the list at the end. If it can't make sense of that list, it keeps a clip of every firefight. Reading kills is new too.
 - Your position on the map doesn't follow you by itself: it updates with every in-game screenshot. This is new and still being tested.
+- The map shared with friends is new too.
 - This is an early version and still needs testing in more raids and on more PCs. If something breaks, [tell us here](https://github.com/FCollante/raidborn-descargas/issues).
 
 ## Credits
 
 - Quests, items, weapons and prices: [tarkov.dev](https://tarkov.dev)
-- Maps: Shebuka and the [tarkov.dev](https://github.com/the-hideout/tarkov-dev-svg-maps) community, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- Maps: Shebuka and the [tarkov.dev](https://github.com/the-hideout/tarkov-dev-svg-maps) community, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The photos from above are loaded from tarkov.dev
 - Builds: the Tarkov Gun Builds channel, with a link to each video
 - Cover photos, public domain: Cpl. Kevin Jones (U.S. Marine Corps), Sgt. Charles Probst (U.S. Army) and "Iraq-dusk", on Wikimedia Commons. Their appearance does not imply endorsement by the U.S. Department of Defense.
 - Goggle sound: CC0 recordings by Joao_Janz, Puerta118m, rylandbrooks, alisonmartinez and Nightflame, on Freesound

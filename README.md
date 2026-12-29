@@ -26,6 +26,8 @@ El precio de ahora, si conviene guardarlo, quién te paga más y en qué mapas b
 
 Acércate, prende lo que quieras ver (salidas, jefes, llaves, cajas, botín) y busca cualquier cosa. Y en la raid muestra dónde estás cada vez que abres el inventario: se prepara una vez en los controles de Tarkov. Las misiones que tomas y entregas se marcan solas, por separado para tu personaje de temporada, el principal y el de PvE.
 
+Si juegas con amigos, comparten el mapa: con el botón Grupo de arriba creas un grupo, les mandas el código y cada uno ve dónde están los demás, el plan que dibujan y los enemigos que marcan.
+
 <p align="center"><img src="img/lamina-armas.webp" alt="Varias builds por arma, y para qué sirve cada una: seis builds de la M4A1 con su retroceso, ergonomía y precio" width="100%"></p>
 
 Las probadas en video enlazan al video.
@@ -54,7 +56,9 @@ Encima del juego solo puede mostrar dos ventanas suyas, y vienen apagadas: el pa
 
 Battlestate no ha aprobado ni revisado esta app, así que nadie te puede prometer más que eso.
 
-Tampoco sube nada tuyo. Las raids quedan en tu carpeta `Videos/Raidborn`. Solo se conecta para bajar los datos de la guía (tarkov.dev y Steam) y para ver en GitHub si hay una versión nueva.
+Tus raids y tus clips no se suben: quedan en tu carpeta `Videos/Raidborn`. La app se conecta para bajar los datos y los mapas de la guía (tarkov.dev y Steam) y para ver en GitHub si hay una versión nueva.
+
+Si entras a un grupo, también manda tu nombre mientras tengas la ventana abierta (así tus amigos ven que estás), tu posición solo durante la raid y lo que dibujas. Va cifrado con el código del grupo, así que solo lo leen quienes lo tienen, y se borra del servidor a las 3 horas. Sin grupo no manda nada.
 
 ## Instalar
 
@@ -62,18 +66,19 @@ Tampoco sube nada tuyo. Las raids quedan en tu carpeta `Videos/Raidborn`. Solo s
 2. Windows puede decir "Windows protegió su PC", porque el instalador no tiene un certificado pagado. Elige **Más información** y **Ejecutar de todas formas**.
 3. En Tarkov, usa el modo de pantalla **Sin bordes**.
 
-Las versiones nuevas se instalan solas cuando no molestan, nunca durante una raid. Si prefieres hacerlo con un botón, se cambia en Ajustes.
+Las versiones nuevas se instalan solas cuando no molestan, nunca durante una raid, y si tienes la app abierta te avisa en Inicio. Si prefieres hacerlo con un botón, se cambia en Ajustes.
 
 ## Lo que todavía no hace perfecto
 
 - Encuentra los tiroteos por el sonido y las bajas en la lista del final. Si no entiende esa lista, guarda un clip de cada tiroteo. Leer las bajas también es nuevo.
 - Tu posición en el mapa no te sigue sola: se pone al día con cada captura del juego. Es nuevo y está en prueba.
+- El mapa compartido con amigos también es nuevo.
 - Es una versión temprana: todavía falta probarla en más raids y en más PC. Si algo falla, [cuéntalo acá](https://github.com/FCollante/raidborn-descargas/issues).
 
 ## Créditos
 
 - Misiones, objetos, armas y precios: [tarkov.dev](https://tarkov.dev)
-- Mapas: Shebuka y la comunidad de [tarkov.dev](https://github.com/the-hideout/tarkov-dev-svg-maps), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es)
+- Mapas: Shebuka y la comunidad de [tarkov.dev](https://github.com/the-hideout/tarkov-dev-svg-maps), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Las fotos desde arriba se cargan desde tarkov.dev
 - Builds: el canal Tarkov Gun Builds, con enlace a cada video
 - Fotos de la portada, de dominio público: Cpl. Kevin Jones (Cuerpo de Marines de EE. UU.), Sgt. Charles Probst (Ejército de EE. UU.) e "Iraq-dusk", en Wikimedia Commons. Que aparezcan aquí no significa que el Departamento de Defensa respalde esta app.
 - Sonido del visor: grabaciones CC0 de Joao_Janz, Puerta118m, rylandbrooks, alisonmartinez y Nightflame, en Freesound
