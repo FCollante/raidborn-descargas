@@ -48,7 +48,7 @@ Raidborn mira el juego solo desde afuera:
 - en el menú, mira esa misma ventana para saber tu nivel, la hora del juego, qué misiones te muestra cada comerciante y cómo va tu refugio. No guarda esas imágenes;
 - lee dos ajustes de Tarkov, sin cambiarlos: con qué tecla abres el inventario y en qué modo de pantalla juegas;
 - al terminar, lee a quién mataste en las pantallas del final que quedaron grabadas;
-- tu posición la saca del nombre de las capturas que sacas tú con la tecla del juego.
+- tu posición la saca del nombre de las capturas que sacas tú con la tecla del juego. No abre esas imágenes, y solo las borra si se lo pides en Ajustes, para que no se junten.
 
 No abre el proceso del juego, no lee su memoria, no inyecta nada y no le manda teclas.
 
@@ -58,7 +58,7 @@ Battlestate no ha aprobado ni revisado esta app, así que nadie te puede promete
 
 Tus raids y tus clips no se suben: quedan en tu carpeta `Videos/Raidborn`. La app se conecta para bajar los datos y los mapas de la guía (tarkov.dev y Steam) y para ver en GitHub si hay una versión nueva.
 
-Si entras a un grupo, también manda tu nombre mientras tengas la ventana abierta (así tus amigos ven que estás), tu posición solo durante la raid y lo que dibujas. Va cifrado con el código del grupo, así que solo lo leen quienes lo tienen, y se borra del servidor a las 3 horas. Sin grupo no manda nada.
+Si entras a un grupo, también manda tu nombre mientras tengas la ventana abierta (así tus amigos ven que estás), tu posición solo durante la raid, lo que dibujas y, si sacas dos capturas seguidas, hacia dónde mirabas: es la seña de "vi a alguien hacia allá", y se apaga en Ajustes. Va cifrado con el código del grupo, así que solo lo leen quienes lo tienen, y se borra del servidor a las 3 horas. Sin grupo no manda nada.
 
 ## Instalar
 
@@ -72,7 +72,7 @@ Las versiones nuevas se instalan solas cuando no molestan, nunca durante una rai
 
 - Encuentra los tiroteos por el sonido y las bajas en la lista del final. Si no entiende esa lista, guarda un clip de cada tiroteo. Leer las bajas también es nuevo.
 - Tu posición en el mapa no te sigue sola: se pone al día con cada captura del juego. Es nuevo y está en prueba.
-- El mapa compartido con amigos también es nuevo.
+- El mapa compartido con amigos también es nuevo, igual que los mapas en 3D.
 - Es una versión temprana: todavía falta probarla en más raids y en más PC. Si algo falla, [cuéntalo acá](https://github.com/FCollante/raidborn-descargas/issues).
 
 ## Créditos

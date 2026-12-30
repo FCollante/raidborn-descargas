@@ -48,7 +48,7 @@ Raidborn only looks at the game from the outside:
 - in the menu, it looks at that same window to learn your level, the in-game time, which quests each trader shows you and how your hideout is going. It does not save those images;
 - it reads two Tarkov settings, without changing them: the key that opens your inventory and your screen mode;
 - afterwards, it reads who you killed from the end screens that were recorded;
-- it gets your position from the names of the screenshots you take with the game's own key.
+- it gets your position from the names of the screenshots you take with the game's own key. It never opens those images, and it only deletes them if you ask for it in Settings, so they don't pile up.
 
 It does not open the game's process, read its memory, inject anything or send it any keys.
 
@@ -58,7 +58,7 @@ Battlestate has not approved or reviewed this app, so nobody can promise you mor
 
 Your raids and clips are not uploaded: they stay in your `Videos/Raidborn` folder. The app goes online to download the guide's data and maps (tarkov.dev and Steam) and to check GitHub for new versions.
 
-If you join a group, it also sends your name while the window is open (so your friends can see you're around), your position only during a raid, and what you draw. It is encrypted with the group's code, so only the people who have it can read it, and it is deleted from the server after 3 hours. Without a group it sends nothing.
+If you join a group, it also sends your name while the window is open (so your friends can see you're around), your position only during a raid, what you draw and, if you take two screenshots in a row, which way you were looking: that is the "saw someone that way" signal, and you can turn it off in Settings. It is encrypted with the group's code, so only the people who have it can read it, and it is deleted from the server after 3 hours. Without a group it sends nothing.
 
 ## Install
 
@@ -72,7 +72,7 @@ New versions install themselves when they won't get in your way, never during a 
 
 - It finds firefights by sound and kills from the list at the end. If it can't make sense of that list, it keeps a clip of every firefight. Reading kills is new too.
 - Your position on the map doesn't follow you by itself: it updates with every in-game screenshot. This is new and still being tested.
-- The map shared with friends is new too.
+- The map shared with friends is new too, and so are the 3D maps.
 - This is an early version and still needs testing in more raids and on more PCs. If something breaks, [tell us here](https://github.com/FCollante/raidborn-descargas/issues).
 
 ## Credits
